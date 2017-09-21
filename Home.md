@@ -9,6 +9,8 @@ Stepcounter sensor thursday ->
 
 Location sensor thursday -> 
 
+Magnetic Field sensor thursday ->
+
 Week 2 Todo list: 
 Continue week 1 sensors 
 
