@@ -12,18 +12,27 @@ Location sensor thursday ->
 Magnetic Field sensor thursday ->
 
 Week 2 Todo list: 
+
 Continue week 1 sensors:
+
 Otto
+
 MapView Add targets (Required)
+
 MapView Show route (Line between location points) (Required to start)
+
 Timer for Maptracking (Required)
+
 Distance for Maptracking (Required)
 
 Stepcounter improvement (Optional)
 
 Valtteri
+
 Saving data to local storage (steps for starters)
+
 Sqlhelper and contentprovider to show data from sql in the stepslist 
+
 Metawear magnetic field (Integrating it to UI compass) (Required)
 
 Creating user to shared preferences (Optional)
