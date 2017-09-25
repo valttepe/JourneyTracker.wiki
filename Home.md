@@ -41,6 +41,10 @@ Week 3 Todo list:
 
 Graphs and showing visually the data
 
+Connecting metawear with bluetooth (so that user knows that application uses metawear)
+
+Changing internal to internal sensors or disabling features if user doesn't have metawear (One of them is required)
+
 fixing bugs and making code clean. 
 
 
